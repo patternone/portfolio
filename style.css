@@ -150,6 +150,13 @@ h2 { font-size: clamp(2.3rem, 5vw, 4rem); letter-spacing: normal; line-height: 1
 .card { display: grid; text-align: left; background: transparent; border: 1px solid var(--line); border-radius: 12px; padding: 0; overflow: hidden; text-decoration: none; }
 .card:hover { border-color: var(--ink); }
 .card img { width: 100%; aspect-ratio: 1; object-fit: contain; }
+.card-preview { position: relative; aspect-ratio: 1; }
+.card-preview > .card-qr {
+  position: absolute; width: 10.1%; height: 10.45%; aspect-ratio: auto;
+  object-fit: contain; background: #fff;
+}
+.card-preview[data-project="44"] > .card-qr { left: 67.95%; top: 74.78%; }
+.card-preview[data-project="39"] > .card-qr { left: 81.45%; top: 78.55%; }
 .card span { padding: 22px 20px; font: 700 1.15rem/1.6 Wild, sans-serif; word-break: keep-all; }
 footer { max-width: 1150px; margin: auto; border-top: 1px solid var(--line); display: flex; justify-content: space-between; padding: 24px clamp(22px, 6vw, 88px); font-size: .85rem; }
 #project { min-height: calc(100svh - 60px); }

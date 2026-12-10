@@ -718,7 +718,18 @@ categories.forEach((category, index) => {
     const card = projectLink(hash, "#" + collection.id, "card");
     const label = document.createElement("span");
     label.textContent = title;
-    card.append(typeof thumbnail === "string" ? artwork(thumbnail, "", "jpg") : pageImage(thumbnail, ""), label);
+    const thumbnailImage = typeof thumbnail === "string" ? artwork(thumbnail, "", "jpg") : pageImage(thumbnail, "");
+    if (first === 44 || first === 39) {
+      const preview = document.createElement("div");
+      preview.className = "card-preview";
+      preview.dataset.project = first;
+      const qr = artwork(first === 44 ? "hail-mary-qr" : "yesterday-film-qr");
+      qr.className = "card-qr";
+      preview.append(thumbnailImage, qr);
+      card.append(preview, label);
+    } else {
+      card.append(thumbnailImage, label);
+    }
     cards.append(card);
   }
 });
