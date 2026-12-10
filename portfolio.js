@@ -1,37 +1,116 @@
 const categories = [
   {
-    name: "브랜드 디자인", english: "BRAND DESIGN",
-    intro: "브랜드가 가진 이야기에서 디자인의 단서를 찾는다.\n그 단서를 색과 형태, 캐릭터와 그래픽으로 구체화하고,\n서로 다른 매체에서도 하나의 인상으로 이어지도록 구성한다.\n각각의 조각이 모여 브랜드만의 모습을 만들어가는 과정이다.",
-    projects: [
-      ["T1 월즈 유니폼 리디자인", 9, 13, 10, "경기장에서의 응원이 일상으로 이어질 수 있도록 2026 T1 월즈 유니폼을 재해석한 개인 프로젝트다."],
-      ["〈밀리의서재〉 북클럽 브랜드 굿즈 프로젝트", 14, 19, 17, "줄자를 모티프로 한 캐릭터 ‘밀리맨’에 네 가지 변형을 더해 독서용품과 생활 소품으로 확장했다."],
-    ],
+    "name": "수상작",
+    "english": "AWARD-WINNING WORKS",
+    "intro": "음악의 기억과 도시의 공간을 잡지에 담고,\n책의 이야기는 북커버와 캐릭터, 북트레일러로 표현했다.\n제12·13회 대학생 출판콘텐츠 공모전 수상작과\n서울국제휘슬러영화제 수상 단편영화 작업을 소개한다.",
+    "projects": [
+      [
+        "〈책을 만드는 사람들〉 잡지 디자인",
+        26,
+        29,
+        "final-06-right",
+        "개인의 음악 경험을 담은 ‘지문에 새긴 음악’을 집필하고 지면을 디자인했다. 제13회 대학생 출판콘텐츠 공모전 잡지 부문 최우수상을 수상했다."
+      ],
+      [
+        "〈지울림: 제18호 도시편집〉 취재·기사 작성",
+        46,
+        49,
+        "final-08-right",
+        "청음 공간 ‘수록곡 기록실’을 취재하고 기사를 작성했다. 제13회 대학생 출판콘텐츠 공모전 잡지 부문 우수상 수상작이다."
+      ],
+      [
+        "〈머리부터 천천히〉 북커버 디자인",
+        31,
+        33,
+        "final-10-left",
+        "다이빙 선수의 성장 이야기를 하늘과 수면, 인물의 움직임으로 표현했다. 제12회 대학생 출판콘텐츠 공모전 북커버 부문 우수상을 수상했다."
+      ],
+      [
+        "〈밀리의서재〉 북클럽 브랜드 굿즈 프로젝트",
+        14,
+        19,
+        17,
+        "줄자를 모티프로 한 ‘밀리맨’과 네 가지 캐릭터 베리에이션을 독서용품과 생활 소품으로 확장했다. 제12회 대학생 출판콘텐츠 공모전 캐릭터 부문 장려상을 수상했다."
+      ],
+      [
+        "〈프로젝트 헤일메리〉 북트레일러 제작",
+        44,
+        45,
+        45,
+        "흰 선 일러스트와 영어 내레이션, 한국어 자막으로 제작한 북트레일러다. 제13회 대학생 출판콘텐츠 공모전 북트레일러 부문 장려상을 수상했다."
+      ],
+      [
+        "〈어제의 나에게〉 단편영화",
+        39,
+        41,
+        41,
+        "판타지 로맨스 단편영화의 컷 편집과 오디오 삽입을 담당했다. 제3회 서울국제휘슬러영화제 학생 부문 수상작이다."
+      ]
+    ]
   },
   {
-    name: "편집 디자인", english: "EDITORIAL DESIGN",
-    intro: "글과 사진에 담긴 이야기를 읽고, 전달할 내용을 고른다.\n정보의 순서와 크기, 여백을 조율하며 읽는 흐름을 만들고,\n주제에 어울리는 서체와 이미지로 지면의 분위기를 더한다.\n흩어진 이야기의 조각을 엮어 하나의 기록으로 완성한다.",
-    projects: [
-      ["〈수록곡 기록실〉 웹매거진 디자인", 21, 25, 24, "음악을 듣고 감정을 기록하는 공간을 취재하고 촬영해 웹매거진으로 구성했다."],
-      ["〈책을 만드는 사람들〉 잡지 디자인", 26, 29, 27, "개인적인 음악 경험을 글과 사진, 인물 실루엣과 악기 이미지로 엮어 잡지 지면을 디자인했다."],
-    ],
+    "name": "브랜드 디자인",
+    "english": "BRAND DESIGN",
+    "intro": "브랜드가 가진 이야기에서 디자인의 단서를 찾는다.\n그 단서를 색과 형태, 캐릭터와 그래픽으로 구체화하고,\n서로 다른 매체에서도 하나의 인상으로 이어지도록 구성한다.\n각각의 조각이 모여 브랜드만의 모습을 만들어가는 과정이다.",
+    "projects": [
+      [
+        "〈T1 Worlds Uniform〉 리디자인",
+        9,
+        13,
+        10,
+        "경기장에서의 응원이 일상으로 이어질 수 있도록 2026 T1 월즈 유니폼을 재해석한 개인 프로젝트다."
+      ],
+      [
+        "〈잇고〉 졸업전시 브랜딩",
+        50,
+        53,
+        "final-22-right",
+        "두 사람의 작업을 실과 매듭으로 연결한 졸업전시 브랜딩이다. 로고와 배너, 인쇄물, 굿즈에서 전시 공간까지 하나의 경험으로 구성했다."
+      ]
+    ]
   },
   {
-    name: "북커버 디자인", english: "BOOK COVER DESIGN",
-    intro: "이야기 속 인물과 장면에서 책을 대표할 순간을 찾는다.\n그 순간의 의미를 이미지와 색, 제목의 형태로 풀어내고,\n여러 표현을 비교하며 책의 분위기를 담을 구성을 찾아간다.\n한 장의 표지가 이야기 전체를 상상하게 하는 조각이 된다.",
-    projects: [
-      ["〈머리부터 천천히〉 북커버 디자인", 31, 33, 32, "다이빙 선수의 성장 이야기를 푸른 하늘, 수면, 인물의 움직임으로 표현했습니다."],
-      ["〈설레는 건 많을수록 좋아〉 북커버 디자인", 34, 37, 35, "일상과 여행에서 발견하는 설렘을 캐릭터와 여행 소품, 연보라와 연노랑의 조합으로 표현했다."],
-    ],
+    "name": "편집 디자인",
+    "english": "EDITORIAL DESIGN",
+    "intro": "글과 사진에 담긴 이야기를 읽고, 전달할 내용을 고른다.\n정보의 순서와 크기, 여백을 조율하며 읽는 흐름을 만들고,\n주제에 어울리는 서체와 이미지로 지면의 분위기를 더한다.\n흩어진 이야기의 조각을 엮어 하나의 기록으로 완성한다.",
+    "projects": [
+      [
+        "〈수록곡 기록실〉 웹매거진 디자인",
+        21,
+        25,
+        24,
+        "청음 공간을 직접 취재하고 촬영한 글과 사진을 다섯 장의 웹매거진으로 확장했다."
+      ],
+      [
+        "〈그림책 원정대: 알사탕〉 활동지·소식지 디자인",
+        54,
+        57,
+        "final-26-left",
+        "중랑숲어린이도서관의 그림책 수업을 위한 활동지와 봉사 활동을 기록한 소식지 내지를 디자인했다."
+      ],
+      [
+        "〈설레는 건 많을수록 좋아〉 북커버 디자인",
+        34,
+        37,
+        35,
+        "일상과 여행의 설렘을 디자이너 본인의 모습을 반영한 캐릭터와 여행 소품, 연보라와 연노랑으로 표현했다."
+      ]
+    ]
   },
   {
-    name: "영상 제작", english: "VIDEO PRODUCTION",
-    intro: "전하고 싶은 이야기를 중심으로 장면의 순서를 구성한다.\n화면과 소리를 고르고, 컷의 길이와 전환을 조절하며\n의도한 감정과 메시지가 자연스럽게 이어지도록 다듬는다.\n시간 속에 놓인 장면의 조각들을 하나의 흐름으로 연결한다.",
-    projects: [
-      ["〈어제의 나에게〉 단편영화", 39, 41, 41, "판타지 로맨스 단편영화 팀 프로젝트에서 컷 편집과 오디오 삽입을 담당했다."],
-      ["〈지문에 새긴 음악〉 영상 제작", 42, 43, 43, "어린 시절부터 쌓아온 음악 경험이 글과 이미지로 기록되어 잡지 한 권으로 완성되는 과정을 영상에 담았다."],
-      ["〈프로젝트 헤일메리〉 북트레일러 제작", 44, 45, 45, "앤디 위어의 소설을 바탕으로 흰 선 일러스트, 영어 내레이션, 한국어 자막을 사용한 북트레일러를 제작했다."],
-    ],
-  },
+    "name": "영상 제작",
+    "english": "VIDEO PRODUCTION",
+    "intro": "전하고 싶은 이야기를 중심으로 장면의 순서를 구성한다.\n화면과 소리를 고르고, 컷의 길이와 전환을 조절하며\n의도한 감정과 메시지가 자연스럽게 이어지도록 다듬는다.\n시간 속에 놓인 장면의 조각들을 하나의 흐름으로 연결한다.",
+    "projects": [
+      [
+        "〈지문에 새긴 음악〉 영상 제작",
+        42,
+        43,
+        43,
+        "어린 시절부터 연습과 공연으로 이어진 음악 경험이 글과 이미지로 기록되어 한 권의 잡지가 되는 과정을 영상에 담았다."
+      ]
+    ]
+  }
 ];
 
 const home = document.querySelector("#home");
@@ -47,6 +126,9 @@ const coverPoints = [18.2, 44.2, 70.2].flatMap(y => [24, 50, 76].map(x => [x, y]
 const routes = new Map();
 const layouts = { 9: "t1", 14: "millie", 21: "record-room", 26: "book-magazine", 31: "slow-cover", 34: "exciting-cover", 39: "yesterday-film", 42: "music-film" };
 layouts[44] = "hail-mary";
+layouts[46] = "city-editing";
+layouts[50] = "itgo";
+layouts[54] = "library";
 const bookCoverBackgrounds = {
   31: "#91b4d3",
   32: "#b3d1e5",
@@ -56,7 +138,6 @@ const bookCoverBackgrounds = {
   36: "#fff4c3",
   37: "#f5f5f5",
 };
-let coverIndex = 0;
 let activeRoute = "";
 
 function pageImage(page, alt) {
@@ -381,15 +462,58 @@ function renderRoute() {
   returnLink.href = history.state?.returnTo || "#contents";
   detail.dataset.theme = layouts[first] || "portfolio";
   const pages = [];
-  if (first === 9) {
-    pages.push(...t1Content());
+  const finalPanel = (name, label) => {
+    const panel = document.createElement("div");
+    panel.className = "final-portfolio-panel";
+    const image = artwork(name, label, "jpg");
+    const viewer = imageViewer(label, [image]);
+    const button = previewButton(image, () => viewer.open(0));
+    button.append(image);
+    panel.append(button, viewer.dialog);
+    return panel;
+  };
+  const finalPages = (entries) => entries.map(([name, label]) => finalPanel(name, label));
+
+  if (first === 46 || first === 50 || first === 54) {
+    const entries = {
+      46: [["final-08-left", "지울림 취재·기사 소개"], ["final-08-right", "지울림 18호 표지"], ["final-09-left", "수록곡 기록실 공간 답사"], ["final-09-right", "공간 촬영과 기사 작성"]],
+      50: [["final-21-left", "잇고 졸업전시 브랜딩 소개"], ["final-21-right", "잇고 로고"], ["final-22-left", "전시 배너와 인쇄물 및 굿즈"], ["final-22-right", "졸업전시 공간 구성"]],
+      54: [["final-26-right", "그림책 원정대 활동지·소식지 소개"], ["final-26-left", "소식지 목업"], ["final-27-left", "알사탕 활동지와 소식지 편집 디자인"], ["final-27-right", "그림책 수업과 봉사 활동"]]
+    };
+    pages.push(...finalPages(entries[first]));
+  } else if (first === 9) {
+    const content = t1Content();
+    content[0] = finalPanel("final-18-right", "T1 Worlds Uniform 리디자인 소개");
+    content.splice(1, 0, finalPanel("final-19-left", "기존 유니폼 디자인 분석"));
+    content.splice(content.length - 1, 0, finalPanel("final-20-right", "최종 유니폼 디자인"));
+    pages.push(...content);
   } else if (first === 14) {
-    pages.push(...millieContent());
+    const content = millieContent();
+    content[0] = finalPanel("final-12-left", "밀리맨 브랜드 굿즈 프로젝트 소개");
+    pages.push(content[0], finalPanel("final-12-right", "밀리맨 탄생신화"), ...content.slice(1),
+      ...finalPages([["final-14-left", "밀리맨 확장 굿즈"], ["final-14-right", "책 밖에서도 함께하는 밀리맨"]]));
   } else {
     const finalPage = first === 21 ? 23 : last;
     for (let page = first; page <= finalPage; page++) {
       const image = pageImage(page, title + " 작업 이미지");
-      if (page === 21) {
+      const revisedPages = {
+        26: ["final-06-left", "책을 만드는 사람들 소개"],
+        28: ["final-07-left", "잡지 표지 디자인"],
+        29: ["final-07-right", "잡지 내지 디자인"],
+        31: ["final-10-right", "머리부터 천천히 북커버 디자인 소개"],
+        32: ["final-11-left", "다이빙 일러스트와 디자인 콘셉트"],
+        34: ["final-28-left", "설레는 건 많을수록 좋아 북커버 소개"],
+        37: ["final-29-right", "표지와 책날개 디자인 및 색상과 레이아웃"],
+        39: ["final-16-right", "어제의 나에게 단편영화 소개"],
+        40: ["final-17-left", "영상 편집 과정과 소스 정리"],
+        42: ["final-30-right", "지문에 새긴 음악 영상 소개"],
+        44: ["final-15-left", "프로젝트 헤일메리 북트레일러 소개"]
+      };
+      if (revisedPages[page]) {
+        pages.push(finalPanel(...revisedPages[page]));
+        if (page === 31) pages.push(finalPanel("final-10-left", "머리부터 천천히 북커버 목업"));
+        if (page === 42) pages.push(finalPanel("final-31-left", "영상 타임라인과 내레이션 구성"));
+      } else if (page === 21) {
         const cover = document.createElement("div");
         cover.className = "magazine-cover";
         cover.innerHTML = `
@@ -403,7 +527,7 @@ function renderRoute() {
           </div>`;
         pages.push(cover);
       } else if (first === 21) {
-        image.src = "assets/record-room-detail-" + page + ".png";
+        image.src = "assets/final-24-" + (page === 22 ? "left" : "right") + ".jpg";
         image.width = 2410;
         image.height = 2250;
         image.alt = page === 22 ? "취재와 콘텐츠 기획" : "편집 방향과 디자인";
@@ -413,12 +537,7 @@ function renderRoute() {
         panel.className = "book-cover-panel";
         panel.style.backgroundColor = bookCoverBackgrounds[page];
         if (page === 36) {
-          panel.classList.add("exciting-character-panel");
-          panel.append(
-            artwork("exciting-character-heading", "인물 일러스트 및 캐릭터 디자인"),
-            artwork("exciting-character-portrait", "인물 일러스트와 제작 설명"),
-            artwork("exciting-character-notes", "캐릭터 디자인 방향과 표현 요소"),
-          );
+          panel.append(finalPanel("final-29-left", "인물 일러스트와 캐릭터 디자인 방향"));
         } else if (page === 33 || page === 37) {
           const frame = document.createElement("div");
           frame.className = "slow-cover-frame";
@@ -555,7 +674,9 @@ categories.forEach((category, index) => {
   collection.className = "collection";
   collection.id = "collection-" + index;
   collection.hidden = true;
-  collection.innerHTML = '<div class="category-intro"><span class="category-number" aria-hidden="true">' + number + '</span><img class="category-artwork" src="assets/category-intro-' + (index + 1) + '.png" width="1100" height="625" alt="" loading="lazy"><div class="sr-only"><h3>' + category.english + '</h3><h4>' + category.name + '</h4><p></p></div></div><div class="cards"></div>';
+  collection.innerHTML = '<div class="category-intro"><span class="category-number" aria-hidden="true">' + number + '</span><div class="category-copy"><h3></h3><h4></h4><p></p></div></div><div class="cards"></div>';
+  collection.querySelector("h3").textContent = category.english;
+  collection.querySelector("h4").textContent = category.name;
   collection.querySelector(".category-intro p").textContent = category.intro;
   collections.append(collection);
   const cards = collection.querySelector(".cards");
@@ -580,21 +701,24 @@ categories.forEach((category, index) => {
     indexLink.addEventListener("click", () => { projectIndex.open = false; });
     indexItem.append(indexLink);
     projectIndexLinks.append(indexItem);
+    const coverSlot = [9, 14, 21, 26, 31, 34, 39, 42, 44].indexOf(first);
+    if (coverSlot !== -1) {
     const coverLink = projectLink(hash, "#top", "cover-link");
     coverLink.setAttribute("aria-label", title);
-    const [x, y] = coverPoints[coverIndex++];
+    const [x, y] = coverPoints[coverSlot];
     const coverLabel = document.createElement("span");
     coverLabel.className = "cover-label";
     coverLabel.textContent = title;
-    coverLink.append(artwork("cover-glyph-" + coverIndex), coverLabel);
+    coverLink.append(artwork("cover-glyph-" + (coverSlot + 1)), coverLabel);
     coverLink.style.setProperty("--x", x + "%");
     coverLink.style.setProperty("--y", y + "%");
     coverLinks.append(coverLink);
+    }
 
     const card = projectLink(hash, "#" + collection.id, "card");
     const label = document.createElement("span");
     label.textContent = title;
-    card.append(pageImage(thumbnail, ""), label);
+    card.append(typeof thumbnail === "string" ? artwork(thumbnail, "", "jpg") : pageImage(thumbnail, ""), label);
     cards.append(card);
   }
 });

@@ -131,6 +131,17 @@ h2 { font-size: clamp(2.6rem, 7vw, 5.3rem); letter-spacing: -.07em; line-height:
 .category-number { font: clamp(3rem, 9vw, 7rem)/.95 Kkuk, sans-serif; }
 .category-artwork { width: min(100%, 460px); min-width: 0; mix-blend-mode: multiply; }
 .category-number { flex-shrink: 0; }
+.category-copy { min-width: 0; max-width: 700px; }
+.category-copy h3 { margin: 0 0 12px; font: 700 clamp(1.65rem, 3.7vw, 3rem)/1.1 Wild, sans-serif; }
+.category-copy h4 { margin: 0 0 22px; font: 700 1.4rem Wild, sans-serif; }
+.category-copy p { margin: 0; white-space: pre-line; font: 1.2rem/1.8 Sea, sans-serif; }
+.final-portfolio-panel { min-width: 0; }
+.final-portfolio-panel > button { display: block; border: 0; padding: 0; background: transparent; width: min(100%, 1120px); margin-inline: auto; cursor: zoom-in; }
+#project[data-theme="book-magazine"] #project-pages > .final-portfolio-panel { grid-column: 2; }
+#project:is([data-theme="city-editing"], [data-theme="itgo"], [data-theme="library"]) #project-title { font-size: clamp(1.5rem, 3.3vw, 3.2rem); }
+#project:is([data-theme="city-editing"], [data-theme="itgo"], [data-theme="library"]) #project-description { max-width: none; font: 1.3rem/1.7 Sea, sans-serif; }
+.profile .bio li { margin-bottom: .45em; }
+#project[data-theme] #project-description { white-space: normal; }
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
 .card { display: grid; text-align: left; background: transparent; border: 1px solid var(--line); border-radius: 12px; padding: 0; overflow: hidden; text-decoration: none; }
 .card:hover { border-color: var(--ink); }
