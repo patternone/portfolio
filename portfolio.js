@@ -667,7 +667,7 @@ categories.forEach((category, index) => {
   toggle.setAttribute("aria-expanded", "false");
   toggle.setAttribute("aria-controls", "collection-" + index);
   const number = String(index + 1).padStart(2, "0");
-  toggle.innerHTML = '<img src="assets/puzzle-' + (index + 1) + '.png" alt="" width="275" height="280" loading="lazy"><span class="puzzle-number">' + number + '</span><strong>' + category.name + '</strong><small>' + category.english + '</small>';
+  toggle.innerHTML = '<img src="assets/puzzle-' + (index + 1) + '.png" alt="" width="275" height="280" loading="lazy"><span class="puzzle-number">' + number + '</span><strong>' + category.name + ' · ' + category.english + '</strong>';
   puzzles.append(toggle);
 
   const collection = document.createElement("section");
@@ -735,7 +735,7 @@ function fitSingleLine(label) {
     label.style.fontSize = (parseFloat(style.fontSize) * availableWidth / textWidth) + "px";
   }
 }
-const singleLineLabels = [...collections.querySelectorAll(".card span"), document.querySelector(".profile-statement")];
+const singleLineLabels = [...collections.querySelectorAll(".card span"), ...puzzles.querySelectorAll("strong"), document.querySelector(".profile-statement")];
 document.fonts.ready.then(() => singleLineLabels.forEach(fitSingleLine));
 if ("ResizeObserver" in window) {
   const cardWidths = new WeakMap();
