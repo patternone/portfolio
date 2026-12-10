@@ -674,7 +674,7 @@ categories.forEach((category, index) => {
   collection.className = "collection";
   collection.id = "collection-" + index;
   collection.hidden = true;
-  collection.innerHTML = '<div class="category-intro"><span class="category-number" aria-hidden="true">' + number + '</span><div class="category-copy"><h3></h3><h4></h4><p></p></div></div><div class="cards"></div>';
+  collection.innerHTML = '<div class="category-intro"><img class="category-original" src="assets/category-exact-' + (index + 1) + '.png" width="2000" height="599" alt=""><div class="category-copy sr-only"><h3></h3><h4></h4><p></p></div></div><div class="cards"></div>';
   collection.querySelector("h3").textContent = category.english;
   collection.querySelector("h4").textContent = category.name;
   collection.querySelector(".category-intro p").textContent = category.intro;

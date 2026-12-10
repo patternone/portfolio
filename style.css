@@ -135,6 +135,7 @@ h2 { font-size: clamp(2.3rem, 5vw, 4rem); letter-spacing: normal; line-height: 1
 .category-artwork { width: min(100%, 460px); min-width: 0; mix-blend-mode: multiply; }
 .category-number { flex-shrink: 0; }
 .category-copy { min-width: 0; max-width: 700px; }
+.category-original { display: block; width: min(100%, 1000px); height: auto; object-fit: contain; }
 .category-copy h3 { margin: 0 0 12px; font: 700 clamp(1.65rem, 3.7vw, 3rem)/1.1 Wild, sans-serif; }
 .category-copy h4 { margin: 0 0 22px; font: 700 1.4rem Wild, sans-serif; }
 .category-copy p { margin: 0; white-space: pre-line; font: 1.2rem/1.8 Sea, sans-serif; }
