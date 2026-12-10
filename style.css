@@ -462,3 +462,7 @@ main#project[data-theme] #project-description {
   .project-index ul { right: -120px; }
   #next-project { padding-inline: 22px; }
 }
+.card span {
+  min-width: 0; white-space: nowrap; word-break: normal;
+  display: flex; align-items: center; min-height: 76px;
+}

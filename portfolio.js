@@ -723,6 +723,33 @@ categories.forEach((category, index) => {
   }
 });
 
+const cardTitleCanvas = document.createElement("canvas").getContext("2d");
+function fitCardTitle(card) {
+  const label = card.querySelector("span");
+  if (!label.clientWidth || !cardTitleCanvas) return;
+  label.style.removeProperty("font-size");
+  const style = getComputedStyle(label);
+  cardTitleCanvas.font = style.font;
+  const textWidth = cardTitleCanvas.measureText(label.textContent).width;
+  const availableWidth = label.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight) - 2;
+  if (textWidth > availableWidth) {
+    label.style.fontSize = (parseFloat(style.fontSize) * availableWidth / textWidth) + "px";
+  }
+}
+const projectCards = [...collections.querySelectorAll(".card")];
+document.fonts.ready.then(() => projectCards.forEach(fitCardTitle));
+if ("ResizeObserver" in window) {
+  const cardWidths = new WeakMap();
+  const cardObserver = new ResizeObserver(entries => {
+    for (const { target, contentRect } of entries) {
+      if (cardWidths.get(target) === contentRect.width) continue;
+      cardWidths.set(target, contentRect.width);
+      fitCardTitle(target);
+    }
+  });
+  projectCards.forEach(card => cardObserver.observe(card));
+}
+
 if ("IntersectionObserver" in window && window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
   const contentsObserver = new IntersectionObserver((entries, observer) => {
     for (const { target, isIntersecting } of entries) {
