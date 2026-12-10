@@ -701,7 +701,7 @@ categories.forEach((category, index) => {
     indexLink.addEventListener("click", () => { projectIndex.open = false; });
     indexItem.append(indexLink);
     projectIndexLinks.append(indexItem);
-    const coverSlot = [9, 14, 21, 26, 31, 34, 39, 42, 44].indexOf(first);
+    const coverSlot = [9, 14, 21, 26, 31, 50, 39, 42, 44].indexOf(first);
     if (coverSlot !== -1) {
     const coverLink = projectLink(hash, "#top", "cover-link");
     coverLink.setAttribute("aria-label", title);
