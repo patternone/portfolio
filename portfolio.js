@@ -724,8 +724,7 @@ categories.forEach((category, index) => {
 });
 
 const cardTitleCanvas = document.createElement("canvas").getContext("2d");
-function fitCardTitle(card) {
-  const label = card.querySelector("span");
+function fitSingleLine(label) {
   if (!label.clientWidth || !cardTitleCanvas) return;
   label.style.removeProperty("font-size");
   const style = getComputedStyle(label);
@@ -736,18 +735,18 @@ function fitCardTitle(card) {
     label.style.fontSize = (parseFloat(style.fontSize) * availableWidth / textWidth) + "px";
   }
 }
-const projectCards = [...collections.querySelectorAll(".card")];
-document.fonts.ready.then(() => projectCards.forEach(fitCardTitle));
+const singleLineLabels = [...collections.querySelectorAll(".card span"), document.querySelector(".profile-statement")];
+document.fonts.ready.then(() => singleLineLabels.forEach(fitSingleLine));
 if ("ResizeObserver" in window) {
   const cardWidths = new WeakMap();
   const cardObserver = new ResizeObserver(entries => {
     for (const { target, contentRect } of entries) {
       if (cardWidths.get(target) === contentRect.width) continue;
       cardWidths.set(target, contentRect.width);
-      fitCardTitle(target);
+      fitSingleLine(target);
     }
   });
-  projectCards.forEach(card => cardObserver.observe(card));
+  singleLineLabels.forEach(label => cardObserver.observe(label));
 }
 
 if ("IntersectionObserver" in window && window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
